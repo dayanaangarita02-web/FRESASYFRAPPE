@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍓 Fresas Delicia | Fresas con Crema & Frappés Premium</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <style>
+        /* === ESTILOS CSS MEJORADOS === */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #FF2E63;
+            --secondary-color: #FF8BA7;
+            --accent-color: #FFC2D1;
+            --dark-color: #5A0B29;
+            --light-color: #FFF5F8;
+            --text-color: #222222;
+            --white: #FFFFFF;
+            --gold-color: #FFD700;
+            --neon-pink: #FF00FF;
+            --neon-purple: #BF00FF;
+            --gradient-primary: linear-gradient(135deg, #FF2E63 0%, #FF6B9D 100%);
+            --gradient-secondary: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-color);
+            background-color: var(--light-color);
+            overflow-x: hidden;
+            width: 100%;
+            max-width: 100vw;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+        }
+
+        /* === TÍTULOS MEJORADOS === */
+        .main-title {
+            font-size: 4.5rem;
+            font-weight: 900;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 3px 3px 0px rgba(255, 46, 99, 0.2);
+            letter-spacing: -1px;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title {
+            font-size: 3.2rem;
+            font-weight: 900;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 2px 2px 0px rgba(255, 46, 99, 0.15);
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 6px;
+            background: var(--gradient-secondary);
+            border-radius: 3px;
+        }
+
+        .section-subtitle {
+            font-size: 1.4rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto 3rem;
+        }
+
+        /* === EFECTOS NEON MEJORADOS === */
+        .neon-effect {
+            position: relative;
+            display: inline-block;
+        }
+
+        .neon-effect::before {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            z-index: -1;
+            filter: blur(10px);
+            opacity: 0.7;
+        }
+
+        .neon-gold {
+            color: var(--gold-color);
+            text-shadow: 
+                0 0 10px rgba(255, 215, 0, 0.7),
+                0 0 20px rgba(255, 215, 0, 0.5),
+                0 0 30px rgba(255, 215, 0, 0.3);
+            animation: neonGoldPulse 2s infinite alternate;
+        }
+
+        .neon-pink {
+            color: var(--neon-pink);
+            text-shadow: 
+                0 0 10px rgba(255, 0, 255, 0.7),
+                0 0 20px rgba(255, 0, 255, 0.5),
+                0 0 30px rgba(255, 0, 255, 0.3);
+            animation: neonPinkPulse 2s infinite alternate;
+        }
+
+        @keyframes neonGoldPulse {
+            from {
+                text-shadow: 
+                    0 0 5px rgba(255, 215, 0, 0.7),
+                    0 0 10px rgba(255, 215, 0, 0.5);
+            }
+            to {
+                text-shadow: 
+                    0 0 15px rgba(255, 215, 0, 0.9),
+                    0 0 25px rgba(255, 215, 0, 0.7),
+                    0 0 35px rgba(255, 215, 0, 0.5);
+            }
+        }
+
+        @keyframes neonPinkPulse {
+            from {
+                text-shadow: 
+                    0 0 5px rgba(255, 0, 255, 0.7),
+                    0 0 10px rgba(255, 0, 255, 0.5);
+            }
+            to {
+                text-shadow: 
+                    0 0 15px rgba(255, 0, 255, 0.9),
+                    0 0 25px rgba(255, 0, 255, 0.7),
+                    0 0 35px rgba(255, 0, 255, 0.5);
+            }
+        }
+
+        /* === BOTONES MEJORADOS === */
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            padding: 18px 45px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            box-shadow: 0 10px 25px rgba(255, 46, 99, 0.4);
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.7s ease;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(255, 46, 99, 0.6);
+        }
+
+        .btn-secondary {
+            background: var(--gradient-secondary);
+            color: #222;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 8px 20px rgba(255, 215, 0, 0.4);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(255, 215, 0, 0.6);
+        }
+
+        /* === NAVEGACIÓN MEJORADA === */
+        .navbar {
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            border-bottom: 3px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        var(--gradient-primary) border-box;
+            border-bottom: 3px solid transparent;
+        }
+
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 1rem 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-decoration: none;
+        }
+
+        .logo i {
+            margin-right: 15px;
+            font-size: 2.8rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-link {
+            margin-left: 2.2rem;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 8px 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-primary);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: var(--primary-color);
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: var(--gradient-primary);
+            padding: 10px 12px;
+            border-radius: 10px;
+        }
+
+        .bar {
+            display: block;
+            width: 28px;
+            height: 3px;
+            margin: 5px auto;
+            background-color: white;
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+
+        /* === HERO SECTION MEJORADA === */
+        .hero {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 6rem 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 90vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            flex: 1;
+            padding-right: 40px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-image {
+            flex: 1;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: var(--gradient-primary);
+            opacity: 0.1;
+            border-radius: 40% 0 0 40%;
+            z-index: 0;
+        }
+
+        .image-container {
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
+            transition: all 0.5s ease;
+            border: 8px solid white;
+            transform: perspective(1500px) rotateY(-10deg);
+        }
+
+        .image-container:hover {
+            transform: perspective(1500px) rotateY(0deg);
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            max-height: 500px;
+            object-fit: cover;
+        }
+
+        /* === SECCIONES MEJORADAS === */
+        .section {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 6rem 30px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        /* === PRODUCT CARDS MEJORADAS === */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s ease;
+            position: relative;
+            border: 3px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        var(--gradient-primary) border-box;
+        }
+
+        .product-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 35px 70px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--gradient-secondary);
+            color: #222;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: 800;
+            font-size: 0.9rem;
+            z-index: 2;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .product-image {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-content {
+            padding: 2rem;
+        }
+
+        .product-title {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+
+        .product-description {
+            color: #666;
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .product-price {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .current-price {
+            font-size: 2.2rem;
+            font-weight: 900;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-right: 15px;
+        }
+
+        .original-price {
+            font-size: 1.4rem;
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        /* === TOPPINGS SECTION MEJORADA === */
+        .toppings-section {
+            background: linear-gradient(135deg, rgba(255, 46, 99, 0.05) 0%, rgba(255, 139, 167, 0.05) 100%);
+            border-radius: 40px;
+            padding: 5rem;
+            margin: 4rem auto;
+        }
+
+        .toppings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 2rem;
+        }
+
+        .topping-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        var(--gradient-primary) border-box;
+        }
+
+        .topping-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
+        }
+
+        .topping-icon {
+            font-size: 2.8rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1.2rem;
+        }
+
+        .topping-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--text-color);
+        }
+
+        .topping-price {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+
+        /* === DISCOUNT SECTION MEJORADA === */
+        .discount-section {
+            background: var(--gradient-primary);
+            padding: 6rem 30px;
+            margin: 5rem auto;
+            border-radius: 40px;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .discount-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: float 20s linear infinite;
+            z-index: 0;
+        }
+
+        .discount-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .discount-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 12px 30px;
+            border-radius: 30px;
+            margin-bottom: 2rem;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .discount-title {
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .discount-counter {
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            margin: 3rem 0;
+        }
+
+        .counter-item {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 2rem;
+            min-width: 130px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .counter-item span {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: white;
+            display: block;
+        }
+
+        .counter-item p {
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 0;
+        }
+
+        /* === FOOTER MEJORADO === */
+        .footer {
+            background: linear-gradient(135deg, var(--dark-color) 0%, #3c0a1a 100%);
+            color: white;
+            padding: 5rem 30px 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: var(--gradient-primary);
+        }
+
+        .footer-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 4rem;
+        }
+
+        .footer-column h3 {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: var(--gradient-primary);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .social-icons a {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .social-icons a:hover {
+            background: var(--gradient-primary);
+            transform: translateY(-5px);
+        }
+
+        /* === WHATSAPP BUTTON MEJORADO === */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            padding: 20px 35px;
+            border-radius: 60px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 15px 35px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            transition: all 0.3s ease;
+            font-weight: 800;
+            border: 3px solid white;
+            animation: whatsappPulse 2s infinite;
+        }
+
+        @keyframes whatsappPulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            animation: none;
+        }
+
+        /* === RESPONSIVE DESIGN MEJORADO === */
+        @media (max-width: 1100px) {
+            .main-title {
+                font-size: 3.5rem;
+            }
+            
+            .section-title {
+                font-size: 2.8rem;
+            }
+            
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 4rem 30px;
+            }
+            
+            .hero-content {
+                padding-right: 0;
+                margin-bottom: 4rem;
+            }
+            
+            .image-container {
+                transform: none;
+            }
+            
+            .image-container:hover {
+                transform: scale(1.05);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 80px;
+                flex-direction: column;
+                background: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+                z-index: 999;
+                padding: 2rem 0;
+                border-radius: 0 0 20px 20px;
+            }
+            
+            .nav-menu.active {
+                left: 0;
+            }
+            
+            .nav-link {
+                margin: 1.2rem 0;
+                font-size: 1.2rem;
+            }
+            
+            .main-title {
+                font-size: 2.8rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .discount-title {
+                font-size: 2.5rem;
+            }
+            
+            .discount-counter {
+                flex-wrap: wrap;
+                gap: 1.5rem;
+            }
+            
+            .counter-item {
+                min-width: 110px;
+                padding: 1.5rem;
+            }
+            
+            .counter-item span {
+                font-size: 2.5rem;
+            }
+            
+            .whatsapp-btn span {
+                display: none;
+            }
+            
+            .whatsapp-btn {
+                padding: 20px;
+                bottom: 25px;
+                right: 25px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .main-title {
+                font-size: 2.2rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .section {
+                padding: 4rem 20px;
+            }
+            
+            .products-grid, .toppings-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .discount-title {
+                font-size: 2rem;
+            }
+            
+            .counter-item {
+                min-width: 90px;
+                padding: 1.2rem;
+            }
+            
+            .counter-item span {
+                font-size: 2rem;
+            }
+            
+            .btn-primary {
+                padding: 15px 30px;
+                font-size: 1rem;
+            }
+        }
+
+        /* === ANIMACIONES === */
+        @keyframes float {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            100% { transform: translate(-50px, -50px) rotate(360deg); }
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .slide-in-left {
+            animation: slideInLeft 0.8s ease;
+        }
+
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .slide-in-right {
+            animation: slideInRight 0.8s ease;
+        }
+
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVEGACIÓN -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="logo">
+                <i class="fas fa-strawberry"></i>
+                <span class="neon-effect" data-text="Fresas Delicia">Fresas Delicia</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#productos" class="nav-link">Fresas</a></li>
+                <li><a href="#frappes" class="nav-link">Frappés</a></li>
+                <li><a href="#toppings" class="nav-link">Toppings</a></li>
+                <li><a href="#descuentos" class="nav-link neon-pink">🔥 20% OFF</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content slide-in-left">
+            <h1 class="main-title">
+                <span class="neon-gold">🍓 FRESAS DELICIA</span><br>
+                <span style="font-size: 3.5rem;">Sabor que <span class="neon-pink">ENAMORA</span></span>
+            </h1>
+            <p style="font-size: 1.3rem; color: #555; margin-bottom: 2rem; max-width: 600px;">
+                Descubre la combinación perfecta entre <strong>fresas frescas de montaña</strong> y nuestra <strong>crema artesanal exclusiva</strong>. Cada bocado es una experiencia única de sabor y frescura.
+            </p>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <a href="#productos" class="btn-primary">
+                    <i class="fas fa-shopping-cart"></i> Ordenar Ahora
+                </a>
+                <a href="#frappes" class="btn-secondary">
+                    <i class="fas fa-blender"></i> Ver Frappés
+                </a>
+            </div>
+            <div style="margin-top: 3rem; display: flex; align-items: center; gap: 30px; flex-wrap: wrap;">
+                <div style="display: flex; align-items: center;">
+                    <i class="fas fa-star" style="color: var(--gold-color); font-size: 1.5rem; margin-right: 10px;"></i>
+                    <span style="font-weight: 600;">Calidad Premium</span>
+                </div>
+                <div style="display: flex; align-items: center;">
+                    <i class="fas fa-bolt" style="color: var(--neon-pink); font-size: 1.5rem; margin-right: 10px;"></i>
+                    <span style="font-weight: 600;">Entrega Rápida</span>
+                </div>
+                <div style="display: flex; align-items: center;">
+                    <i class="fas fa-gift" style="color: var(--primary-color); font-size: 1.5rem; margin-right: 10px;"></i>
+                    <span style="font-weight: 600;">Regalos por Compra</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image slide-in-right">
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                     alt="Fresas con crema premium" 
+                     onerror="this.src='https://images.unsplash.com/photo-1586201375761-83865001e31c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'">
+            </div>
+        </div>
+    </section>
+
+    <!-- FRESAS CON CREMA -->
+    <section id="productos" class="section">
+        <div class="section-header fade-in">
+            <h2 class="section-title">🍓 Fresas con <span class="neon-gold">Crema Premium</span></h2>
+            <p class="section-subtitle">Selecciona el tamaño perfecto para disfrutar de nuestras fresas con crema artesanal. ¡Frescura garantizada!</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card fade-in">
+                <div class="product-badge neon-pink">MÁS VENDIDO</div>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fresas pequeñas">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Vaso Pequeño <span class="neon-gold">✨</span></h3>
+                    <p class="product-description">Ideal para una persona. Fresas seleccionadas con nuestra crema especial en vaso de 8oz.</p>
+                    <div class="product-price">
+                        <span class="current-price">$12.000 COP</span>
+                    </div>
+                    <button class="btn-primary" onclick="orderProduct('Fresas Pequeñas', 12000)" style="width: 100%;">
+                        <i class="fas fa-cart-plus"></i> Ordenar Ahora
+                    </button>
+                </div>
+            </div>
+            
+            <div class="product-card fade-in">
+                <div class="product-badge" style="background: var(--gradient-secondary);">MEJOR VALOR</div>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fresas medianas">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Vaso Mediano <span class="neon-pink">🔥</span></h3>
+                    <p class="product-description">Perfecto para compartir. Más fresas y más crema en vaso de 12oz con toppings seleccionados.</p>
+                    <div class="product-price">
+                        <span class="current-price">$20.000 COP</span>
+                        <span class="original-price">$24.000</span>
+                    </div>
+                    <button class="btn-primary" onclick="orderProduct('Fresas Medianas', 20000)" style="width: 100%;">
+                        <i class="fas fa-cart-plus"></i> Ordenar Ahora
+                    </button>
+                </div>
+            </div>
+            
+            <div class="product-card fade-in">
+                <div class="product-badge neon-gold">GRAN FAMILIA</div>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fresas familiares">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Vaso Familiar <span class="neon-pink">👨‍👩‍👧‍👦</span></h3>
+                    <p class="product-description">Para toda la familia. Fresas premium con toppings especiales en vaso XL de 16oz.</p>
+                    <div class="product-price">
+                        <span class="current-price">$35.000 COP</span>
+                        <span class="original-price">$42.000</span>
+                    </div>
+                    <button class="btn-primary" onclick="orderProduct('Fresas Familiares', 35000)" style="width: 100%;">
+                        <i class="fas fa-cart-plus"></i> Ordenar Ahora
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FRAPPÉS -->
+    <section id="frappes" class="section" style="background: linear-gradient(135deg, rgba(255, 215, 0, 0.05) 0%, rgba(255, 165, 0, 0.05) 100%); border-radius: 40px;">
+        <div class="section-header fade-in">
+            <h2 class="section-title">🥤 Frappés <span class="neon-gold">Refrescantes</span> 14oz</h2>
+            <p class="section-subtitle">Deliciosos frappés hechos con frutas frescas y hielo triturado. ¡La combinación perfecta para refrescarte!</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card fade-in">
+                <div class="product-badge neon-pink">#1 EN VENTAS</div>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Frappé Mango">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Mango Biche <span class="neon-gold">🥭</span></h3>
+                    <p class="product-description">Frappé refrescante de mango verde con un toque de lima y chile en polvo. ¡Una explosión de sabor!</p>
+                    <div class="product-price">
+                        <span class="current-price">$15.000 COP</span>
+                    </div>
+                    <button class="btn-primary" onclick="orderProduct('Frappé Mango Biche', 15000)" style="width: 100%;">
+                        <i class="fas fa-blender"></i> Ordenar Ahora
+                    </button>
+                </div>
+            </div>
+            
+            <div class="product-card fade-in">
+                <div class="product-badge" style="background: linear-gradient(135deg, #90EE90, #32CD32); color: #222;">SALUDABLE</div>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Frappé Verde">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Frappé Verde <span class="neon-gold">🌿</span></h3>
+                    <p class="product-description">Mezcla de espinaca, piña, manzana verde y jengibre. Energizante y lleno de nutrientes.</p>
+                    <div class="product-price">
+                        <span class="current-price">$16.000 COP</span>
+                    </div>
+                    <button class="btn-primary" onclick="orderProduct('Frappé Verde', 16000)" style="width: 100%;">
+                        <i class="fas fa-blender"></i> Ordenar Ahora
+                    </button>
+                </div>
+            </div>
+            
+            <div class="product-card fade-in">
+                <div class="product-badge" style="background: linear-gradient(135deg, #8B4513, #A0522D);">EXÓTICO</div>
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1546171753-97d7676e4602?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Frappé Tamarindo">
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">Tamarindo <span class="neon-gold">🌮</span></h3>
+                    <p class="product-description">Frappé dulce y ácido de tamarindo natural con un toque de canela. ¡Sabor tradicional!</p>
+                    <div class="product-price">
+                        <span class="current-price">$14.000 COP</span>
+                    </div>
+                    <button class="btn-primary" onclick="orderProduct('Frappé Tamarindo', 14000)" style="width: 100%;">
+                        <i class="fas fa-blender"></i> Ordenar Ahora
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOPPINGS -->
+    <section id="toppings" class="toppings-section">
+        <div class="section-header fade-in">
+            <h2 class="section-title">✨ Toppings <span class="neon-gold">Premium</span></h2>
+            <p class="section-subtitle">Personaliza tus fresas con crema con nuestros deliciosos toppings. ¡Haz cada bocado único!</p>
+        </div>
+        <div class="toppings-grid">
+            <div class="topping-card fade-in">
+                <div class="topping-icon">
+                    <i class="fas fa-candy-cane"></i>
+                </div>
+                <h3 class="topping-title">Chocolate</h3>
+                <p class="topping-price">+$2.000</p>
+            </div>
+            
+            <div class="topping-card fade-in">
+                <div class="topping-icon">
+                    <i class="fas fa-cookie"></i>
+                </div>
+                <h3 class="topping-title">Chocorramo</h3>
+                <p class="topping-price">+$3.000</p>
+            </div>
+            
+            <div class="topping-card fade-in">
+                <div class="topping-icon">
+                    <i class="fas fa-pepper-hot"></i>
+                </div>
+                <h3 class="topping-title">Pepitas</h3>
+                <p class="topping-price">+$1.500</p>
+            </div>
+            
+            <div class="topping-card fade-in">
+                <div class="topping-icon">
+                    <i class="fas fa-seedling"></i>
+                </div>
+                <h3 class="topping-title">Maní Crocante</h3>
+                <p class="topping-price">+$2.500</p>
+            </div>
+            
+            <div class="topping-card fade-in">
+                <div class="topping-icon">
+                    <i class="fas fa-ice-cream"></i>
+                </div>
+                <h3 class="topping-title">Coco Rayado</h3>
+                <p class="topping-price">+$1.800</p>
+            </div>
+            
+            <div class="topping-card fade-in">
+                <div class="topping-icon">
+                    <i class="fas fa-stroopwafel"></i>
+                </div>
+                <h3 class="topping-title">Galleta Oreo</h3>
+                <p class="topping-price">+$2.200</p>
+            </div>
+            
+            <div class="topping-card fade-in">
+                <div class="topping-icon">
+                    <i class="fas fa-birthday-cake"></i>
+                </div>
+                <h3 class="topping-title">Sprinkles</h3>
+                <p class="topping-price">+$1.200</p>
+            </div>
+            
+            <div class="topping-card fade-in">
+                <div class="topping-icon">
+                    <i class="fas fa-cheese"></i>
+                </div>
+                <h3 class="topping-title">Queso Crema</h3>
+                <p class="topping-price">+$2.800</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESCUENTOS -->
+    <section id="descuentos" class="discount-section">
+        <div class="discount-content fade-in">
+            <div class="discount-badge">
+                <i class="fas fa-calendar-day"></i>
+                <span style="font-weight: 800; letter-spacing: 1px;">JUEVES DE DESCUENTO</span>
+            </div>
+            <h2 class="discount-title">
+                <span class="neon-gold">¡20% DE DESCUENTO!</span><br>
+                <span style="font-size: 2.5rem;">Todos los jueves en todos los productos</span>
+            </h2>
+            <p style="font-size: 1.3rem; color: rgba(255,255,255,0.9); max-width: 800px; margin: 0 auto 3rem;">
+                Aprovecha nuestro día especial para disfrutar de nuestras fresas con crema y frappés a un precio increíble. ¡No pierdas esta oportunidad única cada semana!
+            </p>
+            
+            <div class="discount-counter">
+                <div class="counter-item">
+                    <span id="days">00</span>
+                    <p>Días</p>
+                </div>
+                <div class="counter-item">
+                    <span id="hours">00</span>
+                    <p>Horas</p>
+                </div>
+                <div class="counter-item">
+                    <span id="minutes">00</span>
+                    <p>Minutos</p>
+                </div>
+                <div class="counter-item">
+                    <span id="seconds">00</span>
+                    <p>Segundos</p>
+                </div>
+            </div>
+            
+            <p style="font-style: italic; color: rgba(255,255,255,0.8);">
+                * Descuento aplica todos los jueves de 8:00 AM a 8:00 PM
+            </p>
+            
+            <a href="#productos" class="btn-secondary" style="margin-top: 3rem; font-size: 1.3rem; padding: 20px 50px;">
+                <i class="fas fa-bolt"></i> APROVECHAR OFERTA
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto" class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <a href="#inicio" class="logo" style="font-size: 2.2rem; margin-bottom: 2rem; display: inline-block;">
+                    <i class="fas fa-strawberry"></i>
+                    <span class="neon-effect" data-text="Fresas Delicia">Fresas Delicia</span>
+                </a>
+                <p style="color: rgba(255,255,255,0.8); margin-bottom: 2rem;">
+                    Las mejores fresas con crema y frappés de Colombia. Frescura, sabor y calidad en cada bocado y sorbo.
+                </p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Calle 123 #45-67, Medellín, Colombia</p>
+                <p><i class="fas fa-phone"></i> +57 300 123 4567</p>
+                <p><i class="fas fa-envelope"></i> info@fresasdelicia.com</p>
+                <p><i class="fas fa-clock"></i> Lunes a Domingos: 8:00 AM - 10:00 PM</p>
+                <p style="color: var(--accent-color); font-weight: 700; margin-top: 1.5rem;">
+                    <i class="fas fa-shipping-fast"></i> ¡Delivery gratuito en pedidos mayores a $30.000!
+                </p>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Programa de Fidelidad</h3>
+                <p style="color: var(--accent-color); font-weight: 700; margin-bottom: 1.5rem;">
+                    <i class="fas fa-gift"></i> ¡Gana premios con cada compra!
+                </p>
+                <p><i class="fas fa-star" style="color: var(--gold-color);"></i> 5 compras: Topping gratis</p>
+                <p><i class="fas fa-star" style="color: var(--gold-color);"></i> 10 compras: Frappé 14oz gratis</p>
+                <p><i class="fas fa-star" style="color: var(--gold-color);"></i> 20 compras: Vaso especial + 50% descuento</p>
+                <p style="margin-top: 1.5rem; font-style: italic; color: rgba(255,255,255,0.8);">
+                    ¡Acumula tus compras y disfruta de increíbles beneficios!
+                </p>
+            </div>
+        </div>
+        
+        <div style="text-align: center; padding-top: 3rem; margin-top: 3rem; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p style="color: rgba(255,255,255,0.7);">
+                &copy; 2023 <span style="color: var(--accent-color); font-weight: 700;">Fresas Delicia</span> - Fresas con Crema & Frappés Premium. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- BOTÓN DE WHATSAPP -->
+    <a href="https://wa.me/573001234567?text=¡Hola!%20Me%20interesan%20sus%20fresas%20con%20crema%20y%20frappés" 
+       class="whatsapp-btn" 
+       target="_blank">
+        <i class="fab fa-whatsapp" style="font-size: 1.8rem; margin-right: 10px;"></i>
+        <span>Ordenar por WhatsApp</span>
+    </a>
+
+    <!-- MODAL DE PEDIDO -->
+    <div id="orderModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 2000; justify-content: center; align-items: center; padding: 20px;">
+        <div style="background: white; border-radius: 25px; padding: 3rem; max-width: 500px; width: 100%; position: relative; animation: modalAppear 0.5s ease;">
+            <button onclick="closeModal()" style="position: absolute; top: 20px; right: 20px; background: var(--gradient-primary); color: white; border: none; width: 40px; height: 40px; border-radius: 50%; font-size: 1.5rem; cursor: pointer;">×</button>
+            
+            <h3 style="font-size: 2rem; margin-bottom: 1.5rem; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Completa tu pedido</h3>
+            
+            <div style="margin-bottom: 2rem; padding: 1.5rem; background: #f9f9f9; border-radius: 15px;">
+                <p style="margin-bottom: 0.5rem;"><strong>Producto:</strong> <span id="modalProduct">-</span></p>
+                <p style="margin-bottom: 0.5rem;"><strong>Precio:</strong> <span id="modalPrice">-</span></p>
+                <p><strong>Total:</strong> <span id="modalTotal">-</span></p>
+            </div>
+            
+            <form id="orderForm" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Nombre completo *</label>
+                    <input type="text" required style="width: 100%; padding: 15px; border: 2px solid #eee; border-radius: 10px; font-family: 'Poppins', sans-serif;">
+                </div>
+                
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Teléfono *</label>
+                    <input type="tel" required style="width: 100%; padding: 15px; border: 2px solid #eee; border-radius: 10px; font-family: 'Poppins', sans-serif;">
+                </div>
+                
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Dirección de entrega *</label>
+                    <textarea required rows="3" style="width: 100%; padding: 15px; border: 2px solid #eee; border-radius: 10px; font-family: 'Poppins', sans-serif;"></textarea>
+                </div>
+                
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Cantidad</label>
+                    <select style="width: 100%; padding: 15px; border: 2px solid #eee; border-radius: 10px; font-family: 'Poppins', sans-serif;">
+                        <option value="1">1 unidad</option>
+                        <option value="2">2 unidades</option>
+                        <option value="3">3 unidades</option>
+                        <option value="4">4 unidades</option>
+                        <option value="5">5 unidades</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">
+                    <i class="fab fa-whatsapp"></i> Enviar pedido por WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Navegación responsive
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+        
+        // Cerrar menú al hacer clic en enlace
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+        
+        // Scroll suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Contador de descuento
+        function updateCountdown() {
+            const now = new Date();
+            let nextThursday = new Date();
+            
+            // Encontrar próximo jueves
+            const daysUntilThursday = (4 - now.getDay() + 7) % 7;
+            nextThursday.setDate(now.getDate() + (daysUntilThursday === 0 ? 7 : daysUntilThursday));
+            nextThursday.setHours(8, 0, 0, 0);
+            
+            if(now > nextThursday) {
+                nextThursday.setDate(nextThursday.getDate() + 7);
+            }
+            
+            const timeDiff = nextThursday - now;
+            
+            const days = Math.floor(timeDiff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((timeDiff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((timeDiff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((timeDiff % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+        
+        // Sistema de pedidos
+        let currentProduct = '';
+        let currentPrice = 0;
+        
+        function orderProduct(product, price) {
+            currentProduct = product;
+            currentPrice = price;
+            
+            document.getElementById('modalProduct').textContent = product;
+            document.getElementById('modalPrice').textContent = `$${price.toLocaleString()} COP`;
+            document.getElementById('modalTotal').textContent = `$${price.toLocaleString()} COP`;
+            
+            document.getElementById('orderModal').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeModal() {
+            document.getElementById('orderModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Manejar formulario de pedido
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = this.querySelector('input[type="text"]').value;
+            const phone = this.querySelector('input[type="tel"]').value;
+            const address = this.querySelector('textarea').value;
+            const quantity = this.querySelector('select').value;
+            
+            const totalPrice = currentPrice * parseInt(quantity);
+            
+            const message = `¡Hola Fresas Delicia!%0A%0AQuiero ordenar:%0A%0A*Producto:* ${currentProduct}%0A*Cantidad:* ${quantity}%0A*Total:* $${totalPrice.toLocaleString()} COP%0A*Nombre:* ${name}%0A*Teléfono:* ${phone}%0A*Dirección:* ${address}%0A%0A¡Por favor, confirmen mi pedido!`;
+            
+            window.open(`https://wa.me/573001234567?text=${message}`, '_blank');
+            
+            closeModal();
+            this.reset();
+            
+            // Mostrar mensaje de confirmación
+            showNotification('¡Pedido enviado! Revisa WhatsApp para confirmar.');
+        });
+        
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: var(--gradient-primary);
+                color: white;
+                padding: 20px 30px;
+                border-radius: 15px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+                z-index: 3000;
+                animation: slideInRight 0.5s ease;
+                border: 3px solid white;
+                max-width: 300px;
+            `;
+            notification.innerHTML = `
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <i class="fas fa-check-circle" style="font-size: 1.5rem;"></i>
+                    <div>
+                        <strong style="display: block; margin-bottom: 5px;">¡Éxito!</strong>
+                        <span>${message}</span>
+                    </div>
+                </div>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'slideOutRight 0.5s ease';
+                setTimeout(() => notification.remove(), 500);
+            }, 3000);
+        }
+        
+        // Agregar animación CSS para notificación
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideOutRight {
+                from { transform: translateX(0); opacity: 1; }
+                to { transform: translateX(100%); opacity: 0; }
+            }
+            @keyframes modalAppear {
+                from { opacity: 0; transform: translateY(-50px) scale(0.9); }
+                to { opacity: 1; transform: translateY(0) scale(1); }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // Efecto de scroll para activar enlaces
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if(scrollY >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if(link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Efecto de carga
+        window.addEventListener('load', () => {
+            document.body.classList.add('loaded');
+            
+            // Mostrar oferta especial después de 3 segundos
+            setTimeout(() => {
+                showNotification('¡Jueves de descuento! 20% OFF en todos los productos');
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
